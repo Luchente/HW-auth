@@ -1,0 +1,8 @@
+@"
+build/
+.git
+.idea/
+.gigaide/
+*.iml
+**/*.log
+"@ | Set-Content .\.dockerignore
